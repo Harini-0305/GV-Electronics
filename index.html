@@ -1,0 +1,2568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>TV Repair Service</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="logo">GV ELECTRONICS</div>
+
+  <nav class="nav" id="navMenu">  
+    <a href="#home">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#service">Service</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <a href="tel:+917550190085" class="call-btn">📞 +91 75501 90085</a>
+
+  <!-- Hamburger -->
+  <div class="hamburger" id="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</header>
+
+
+<!-- HERO SECTION -->
+<section id="home" class="hero">
+<div class="hero-slider">
+  <img src="images/slide1.jpg" class="hero-slide active">
+  <img src="images/slide2.jpg" class="hero-slide">
+  <img src="images/slide3.jpg" class="hero-slide">
+  <img src="images/slide4.jpg" class="hero-slide">
+  <img src="images/slide5.jpg" class="hero-slide">
+  <!-- <img src="images/slide6.jpg" class="hero-slide">
+  <img src="images/slide7.jpg" class="hero-slide">
+  <img src="images/slide8.jpg" class="hero-slide">
+  <img src="images/slide9.jpg" class="hero-slide">
+  <img src="images/slide10.jpg" class="hero-slide"> -->
+</div>
+  <div class="hero-left">
+    <!-- <h4>TV Repair Services in Chennai</h4> -->
+    <h1>Professional  Repair<br> & Service Center in chennai</h1>
+ <!-- TOP BUTTONS (keep old CSS) -->
+<!-- <div class="hero-buttons-row">
+  <a href="#book-service" class="btn black">Book Service</a>
+  <a href="tel:+917550190085" class="btn outline">Call Now</a>
+</div> -->
+
+<!-- BELOW BUTTONS (new style only here) -->
+<div class="hero-buttons-vertical below-only">
+  <a href="#service" class="below-btn">LED/LCD TV</a>
+  <a href="#service" class="below-btn">Home Theatre</a>
+  <a href="#service" class="below-btn">SoundBar</a>
+  <a href="#service" class="below-btn">AV Reciever</a>
+</div>
+
+
+
+    
+  </div>
+  
+
+  <!-- BOOK SERVICE FORM -->
+  <div class="form-card">
+  <h2>Book TV Repair Service</h2>
+  <p class="sub">Service Within 24-48 Hours</p>
+
+  <form action="https://formsubmit.co/gvelectronicsservice@gmail.com" method="POST">
+
+    <!-- REQUIRED HIDDEN SETTINGS -->
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_subject" value="New TV Service Booking - GV Electronics">
+    <input type="hidden" name="_next" value="https://gvelectronic.com/index.html">
+    <input type="hidden" name="_honey" style="display:none">
+
+    <div class="row">
+      <div class="field">
+        <span class="icon">👤</span>
+        <input type="text" name="name" placeholder="Your Name" required>
+      </div>
+
+      <div class="field">
+        <span class="icon">📞</span>
+        <input type="tel" name="phone" placeholder="Phone Number" required>
+      </div>
+    </div>
+
+    <div class="field">
+      <span class="icon">📺</span>
+      <select name="service_type" required>
+        <option value="">Select Service Type</option>
+        <option>LED / LCD TV</option>
+        <option>AV Receiver</option>
+        <option>Soundbar</option>
+        <option>Home Theatre</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <span class="icon">🛠</span>
+      <input type="text" name="brand" placeholder="Your Brand">
+    </div>
+
+    <div class="field">
+      <span class="icon">📍</span>
+      <input type="text" name="location" placeholder="Area / Pincode" required>
+    </div>
+
+    <button type="submit" class="submit-btn">Book Now</button>
+
+  </form>
+</div>
+
+</div>
+<script>
+  const hamburger = document.getElementById("hamburger");
+  const navMenu = document.getElementById("navMenu");
+
+  hamburger.addEventListener("click", () => {
+    navMenu.classList.toggle("active");
+  });
+</script>
+</section>
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/917550190085" target="_blank" class="float-btn whatsapp">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<!-- Call Floating Button -->
+<a href="tel:+9175501 90085" class="float-btn call">
+  <i class="fa-solid fa-phone"></i>
+</a>
+<!-- Brands Section -->
+ <section class="tv-brands-section">
+  <h2 class="tv-brands-title">Brands We Cater</h2>
+
+  <div class="tv-brands-slider">
+    <div class="tv-brands-track" id="tvBrandsTrack">
+      <!-- Logos load here -->
+    </div>
+  </div>
+</section>
+<section class="brands-section">
+  <!-- <h2 class="brands-title">Brands We Cater</h2> -->
+
+  <div class="brands-slider">
+    <div class="brands-track" id="brandsTrack">
+      <!-- Brand images auto load here -->
+    </div>
+  </div>
+
+  <!-- <button class="brands-btn">All brands</button> -->
+</section>
+
+<!-- about us -->
+ <section class="about-section" id="about">
+  <div class="about-card">
+
+    <div class="about-title">
+      <i class="fa-solid fa-circle-info"></i>
+      <span>About Us</span>
+    </div>
+
+        <p>
+    <strong>GV Electronics</strong> was established in 2017 with a vision to provide reliable and high-quality electronic services to customers. Since our beginning, we have been consistently delivering professional solutions for LED TVs, audio systems, AV receivers, and home theater setups.
+    </p>
+
+    <p>
+      We are committed to customer satisfaction by offering doorstep service and field support, ensuring convenience and timely assistance. We work with genuine products and trusted suppliers to maintain quality and reliability in every service we provide.
+    </p>
+
+    <p>
+     At GV Electronics, our focus is on building long-term relationships with customers and business partners through honest service, technical expertise, and guaranteed workmanship.
+    </p>
+
+    <a href="tel:+917550190085" class="about-call">
+      <i class="fa-solid fa-phone"></i> Call Now
+    </a>
+
+  </div>
+</section>
+
+
+
+<section class="services">
+<section id="service" class="service-section"></section>
+  <h2>We are specialized For</h2>
+  <!-- <p class="services-sub">
+    We provide service and repair for all kinds of TV's like
+  </p> -->
+
+  <!-- TV TYPE BUTTONS -->
+  <!-- <div class="tv-types">
+    <span>LED</span>
+    <span>LCD</span>
+    <span>OLED</span>
+    <span>Smart TV</span>
+    <span>Android TV</span>
+  </div>
+
+  <p class="note">
+    We repair Sony devices and other brand devices but are not affiliated with Sony Corporation or any brand.
+  </p> -->
+
+  <!-- SERVICE CARDS -->
+  <div class="service-grid">
+
+    <div class="service-card">
+      <i class="fa-solid fa-tv"></i>
+      <h4>Screen Repair &<br>Replacement</h4>
+    </div>
+
+    <div class="service-card">
+      <i class="fa-solid fa-volume-high"></i>
+      <h4>Audio &<br>Video Issues</h4>
+    </div>
+
+    <div class="service-card">
+  <i class="fa-solid fa-microchip"></i>
+  <h4>Chip Level<br>Service</h4>
+</div>
+
+
+    <div class="service-card">
+      <i class="fa-solid fa-microchip"></i>
+      <h4>IC / MotherBoard<br>Replacement</h4>
+    </div>
+
+    <div class="service-card">
+      <i class="fa-solid fa-microchip"></i>
+      <h4>Software Issues</h4>
+    </div>
+
+    <div class="service-card">
+      <i class="fa-solid fa-wifi"></i>
+      <h4>Connectivity Issues</h4>
+    </div>
+
+    <div class="service-card">
+      <i class="fa-solid fa-gamepad"></i>
+      <h4>Remote Control Issues</h4>
+    </div>
+
+    <div class="service-card">
+      <i class="fa-solid fa-bolt"></i>
+      <h4>Power Issues</h4>
+    </div>
+
+    <div class="service-card">
+      <i class="fa-solid fa-screwdriver-wrench"></i>
+      <h4>Panel Repair Service</h4>
+    </div>
+
+    <div class="service-card">
+      <i class="fa-solid fa-desktop"></i>
+      <h4>Display Backlight Issues</h4>
+    </div>
+
+    <div class="service-card">
+      <i class="fa-solid fa-gear"></i>
+      <h4>Smart TV Setup</h4>
+    </div>
+
+    <div class="service-card">
+      <i class="fa-solid fa-house"></i>
+      <h4>Home Installation</h4>
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- time audio service -->
+<section class="av-services">
+  <h2>Our Services</h2>
+
+  <div class="av-grid">
+
+    <!-- CARD 1 -->
+    <div class="av-card">
+  <img src="images/led-lcd-tv-service.jpg" alt="LED LCD TV Service">
+
+  <h3>LED / LCD TV </h3>
+
+  <p class="short-text">
+    Professional LED and LCD TV installation and servicing.
+  </p>
+
+  <div class="more-text">
+    <p>
+      We offer expert LED and LCD TV services including wall mounting,
+      display issue repair, sound troubleshooting, and performance optimization
+      for a perfect viewing experience.
+    </p>
+  </div>
+
+  <button class="learn-btn">Learn More</button>
+</div>
+
+    <!-- CARD 2 -->
+     <div class="av-card">
+  <img src="images/soundbar-installation.jpg" alt="Sound Bar Service">
+
+  <h3>Sound Bar Setup</h3>
+
+  <p class="short-text">
+   Professional soundbar setup for rich, immersive home audio 
+  </p>
+
+  <div class="more-text">
+    <p>
+      We help you select, install, and optimize sound bars for your TV,
+      ensuring perfect audio balance, proper connectivity, and the best
+      listening experience for your room.
+    </p>
+  </div>
+
+  <button class="learn-btn">Learn More</button>
+</div>
+
+
+    <!-- CARD 3 -->
+    <div class="av-card">
+      <img src="images/avr-service-repair.jpg" alt="AVR Service and Repair">
+
+      <h3>AVR Service & Repair</h3>
+
+      <p class="short-text">
+        Reliable AVR servicing and repair solutions available
+      </p>
+
+      <div class="more-text">
+        <p>
+          We provide AVR service, troubleshooting, and chip-level repair using
+          genuine parts to ensure long-lasting performance and safety.
+        </p>
+      </div>
+
+      <button class="learn-btn">Learn More</button>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="av-card">
+      <img src="images/home-theatre-installation.jpg" alt="Home Theatre Installation">
+
+      <h3>Home Theatre Setup Installation</h3>
+
+      <p class="short-text">
+        Professional home theatre setup and installation services.
+      </p>
+
+      <div class="more-text">
+        <p>
+          We provide complete home theatre installation including speakers,
+          projectors, screens, wiring, and calibration for the best cinematic
+          experience at your home.
+        </p>
+      </div>
+
+      <button class="learn-btn">Learn More</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- time audio service -->
+<section class="av-services">
+  <h2>Our other Core Services </h2>
+
+  <div class="av-grid">
+    <!-- CARD 3 -->
+<div class="av-card">
+  <img src="images/ro-sales-service.jpg" alt="RO Sales & Service">
+
+  <h3>RO Sales & Service</h3>
+
+  <p class="short-text">
+    Reliable RO water purifier sales and maintenance services.
+  </p>
+
+  <div class="more-text">
+    <p>
+      We provide RO water purifier installation, repair, and regular servicing to ensure clean and safe drinking water for your home or office.
+    </p>
+  </div>
+
+  <button class="learn-btn">Learn More</button>
+</div>
+
+<!-- CARD 4 -->
+<div class="av-card">
+  <img src="images/cctv-installation.jpg" alt="CCTV Installation">
+
+  <h3>CCTV Installation</h3>
+
+  <p class="short-text">
+    Professional CCTV camera setup for home and business security.
+  </p>
+
+  <div class="more-text">
+    <p>
+      We provide CCTV system installation, configuration, and maintenance to keep your property safe and monitored 24/7.
+    </p>
+  </div>
+
+  <button class="learn-btn">Learn More</button>
+</div>
+
+<!-- CARD 5 -->
+<div class="av-card">
+  <img src="images/tv-installation.jpg" alt="TV Installation">
+
+  <h3>TV Installation</h3>
+
+  <p class="short-text">
+    Expert TV mounting and installation services guaranteed
+  </p>
+
+  <div class="more-text">
+    <p>
+      We install TVs of all sizes on walls or stands, including cable setup, connections, and optimal positioning for the best viewing experience.
+    </p>
+  </div>
+
+  <button class="learn-btn">Learn More</button>
+</div>
+
+<!-- CARD 6 -->
+<div class="av-card">
+  <img src="images/tv-buy-sell.jpg" alt="TV Buying & Selling">
+
+  <h3>TV Buying & Selling</h3>
+
+  <p class="short-text">
+    Buy or sell new and used TVs with ease and complete transparency
+  </p>
+
+  <div class="more-text">
+    <p>
+      We offer trusted TV sales and purchase services, helping you get the best deals on new or second-hand TVs with guaranteed quality.
+    </p>
+  </div>
+
+  <button class="learn-btn">Learn More</button>
+</div>
+
+  </div>
+</section>
+
+ 
+ 
+<!-- profeesinaltv repair -->
+ <!-- <section class="features">
+  <h2>Professional TV Repair Services in Chennai</h2>
+  <p class="subtitle">Your Trusted TV Service Specialists</p>
+
+  <div class="feature-grid">
+
+    <div class="feature-card blue">
+      <i class="fa-solid fa-location-dot"></i>
+      <h4>Location</h4>
+      <p>Chennai</p>
+    </div>
+
+    <div class="feature-card green">
+      <i class="fa-regular fa-clock"></i>
+      <h4>Quick Service</h4>
+      <p>Same Day Service Available</p>
+    </div>
+
+    <div class="feature-card yellow">
+      <i class="fa-solid fa-shield-halved"></i>
+      <h4>Warranty</h4>
+      <p>30 Days Service Warranty</p>
+    </div>
+
+    <div class="feature-card cyan">
+      <i class="fa-solid fa-screwdriver-wrench"></i>
+      <h4>Professional Service</h4>
+      <p>Experienced Technicians</p>
+    </div>
+
+  </div>
+</section> -->
+
+<!-- about us -->
+ 
+
+<!-- why choose us -->
+ <section class="why-choose-exact">
+  <h2>Why Choose Us?</h2>
+
+  <div class="why-row">
+
+    <div class="why-box">
+      <i class="fa-solid fa-user-check"></i>
+      <h4>Experienced Technicians</h4>
+      <p>Certified and experienced professionals</p>
+    </div>
+
+    <div class="why-box">
+      <i class="fa-regular fa-clock"></i>
+      <h4>Quick Service</h4>
+      <p>Same day service available</p>
+    </div>
+
+    <div class="why-box">
+      <i class="fa-solid fa-indian-rupee-sign"></i>
+      <h4>Best Pricing</h4>
+      <p>Competitive and transparent pricing</p>
+    </div>
+
+    <div class="why-box">
+      <i class="fa-solid fa-gear"></i>
+      <h4>Genuine Parts</h4>
+      <p>Original spare parts used</p>
+    </div>
+
+    <div class="why-box">
+  <i class="fa-solid fa-shield-halved"></i>
+  <h4>Warranty</h4>
+  <p>30 Days Service Warranty</p>
+</div>
+
+
+    
+
+    
+  </div>
+</section>
+<!-- left side image and right side content -->
+<section class="hero-2col">
+
+  <div class="hero-wrap">
+
+  
+   <!-- LEFT BLACK CONTENT -->
+<div class="hero-left hero-left-dark">
+  <h1>GV Electronics – Trusted TV & AV Receiver Services</h1>
+  <p>
+   GV Electronics is an independent service provider delivering professional TV repair and AV receiver setup and servicing solutions.
+  </p>
+
+  <div class="hero-stats">
+    <div>
+      <h2>5000+</h2>
+      <span>Happy Customers</span>
+    </div>
+    <div>
+      <h2>4.8/5</h2>
+      <span>Google Rating</span>
+    </div>
+  </div>
+</div>
+
+
+   <!-- RIGHT IMAGE SLIDER (NEW CLASSES) -->
+<div class="gv-slider-wrap">
+  <div class="gv-slider">
+    <img src="images/img1.jpg" class="gv-slide gv-active" alt="">
+    <img src="images/img2.jpg" class="gv-slide" alt="">
+    <img src="images/img3.jpg" class="gv-slide" alt="">
+    <img src="images/img4.jpg" class="gv-slide" alt="">
+    <img src="images/img5.jpg" class="gv-slide" alt="">
+    <img src="images/img6.jpg" class="gv-slide" alt="">
+    <img src="images/img7.jpg" class="gv-slide" alt="">
+    <img src="images/img8.jpg" class="gv-slide" alt="">
+    <img src="images/img9.jpg" class="gv-slide" alt="">
+    <img src="images/img10.jpg" class="gv-slide" alt="">
+     <img src="images/img11.jpg" class="gv-slide" alt="">
+    <img src="images/img12.jpg" class="gv-slide" alt="">
+    <img src="images/img13.jpg" class="gv-slide" alt="">
+    <img src="images/img14.jpg" class="gv-slide" alt="">
+    <img src="images/img15.jpg" class="gv-slide" alt="">
+    <img src="images/img16.jpg" class="gv-slide" alt="">
+    <img src="images/img17.jpg" class="gv-slide" alt="">
+    <img src="images/img18.jpg" class="gv-slide" alt="">
+    <img src="images/img19.jpg" class="gv-slide" alt="">
+    <img src="images/img20.jpg" class="gv-slide" alt="">
+    <img src="images/img21.jpg" class="gv-slide" alt="">
+    
+    
+
+</div>
+</div>
+
+
+  </div>
+
+</section>
+
+
+
+<!-- Brands Section -->
+
+<!-- privacy policy -->
+
+<section class="policy-section">
+  <div class="policy-container">
+
+    <div class="policy-card">
+      <h3>Privacy Policy</h3>
+      <p>
+        Your personal details are used only to provide service updates.
+        We do not share or sell your information to third parties and
+        ensure basic data protection.
+      </p>
+    </div>
+
+    <div class="policy-card">
+      <h3>Terms of Service</h3>
+      <p>
+        By booking, you agree to allow inspection and repair by our team.
+        Charges apply as discussed. We may reschedule appointments based
+        on availability.
+      </p>
+    </div>
+
+    <div class="policy-card">
+      <h3>Refund Policy</h3>
+      <p>
+        Refunds apply only if no service is delivered or cancelled before
+        dispatch. No refunds once repair is done or parts are used.
+        Disputes are reviewed internally.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- google review section -->
+
+<section class="google-review-section">
+
+  <div class="google-title">
+    <h2>Google Review</h2>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+    <span class="title-line"></span>
+  </div>
+
+  <div class="review-wrapper">
+
+    <!-- <button class="nav-btn left" onclick="moveSlide(-1)">❮</button> -->
+     <div class="review-viewport"></div>
+    <div class="review-slider" id="slider">
+<!-- CARD 1 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">G</div>
+    <div>
+      <h3>Gayathri Chandrasekhar</h3>
+      <span class="date">1 month ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Excellent service, attending on time. He found the fault very fast..."
+     data-full="Excellent service, attending on time. He found the fault very fast, gave a solution, and was straight forward about the price.">
+    Excellent service, attending on time. He found the fault very fast...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+      <!-- CARD 2 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">K</div>
+    <div>
+      <h3>Karthick Manickam</h3>
+      <span class="date">4 months ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="My first visit. Had issue with my Logitech PC speakers. No audio out..."
+     data-full="My first visit. Had issue with my Logitech PC speakers. No audio out in the sub and the speaker was torn out due to some internal issues. After service it's working good. Service is good. On time delivery. Assisting good. Thanks. 👍😊">
+    My first visit. Had issue with my Logitech PC speakers. No audio out...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+      <!-- CARD 3 -->
+<!-- CARD 4 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">F</div>
+    <div>
+      <h3>Francina Mala</h3>
+      <span class="date">a month ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Excellent service. I gave my Sony sound system for repair..."
+     data-full="Excellent service. I gave my Sony sound system for repair. It was delivered within 2 days and working fine. Mr. Muthukumar who attended this is very skilled and knowledgeable in his work.">
+    Excellent service. I gave my Sony sound system for repair...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+      <!-- CARD 4 -->
+       <!-- CARD 5 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">S</div>
+    <div>
+      <h3>Shanthi Venkat</h3>
+      <span class="date">a year ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Best LED TV service done in GV Electronic. My TV display was in issue..."
+     data-full="Best LED TV service done in GV Electronic. My TV display was in issue and I took my TV to some service centre, but everyone asked me to change the display and was expecting around 12k. Saw this GV Electronic on Google and approached him. He analysed the fault and rectified it within an hour. It cost me around 1000 rs. Best service and a trusted person. Thank you guys.">
+    Best LED TV service done in GV Electronic. My TV display was in issue...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+      <!-- CARD 5 -->
+     <!-- CARD 6 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">L</div>
+    <div>
+      <h3>L Karthik</h3>
+      <span class="date">a year ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="I found this store from Google search results and tried giving my TV..."
+     data-full="I found this store from Google search results and have tried giving my TV for repairing in multiple places but they couldn't get it solved. That's when I found this shop and the person Mr. Muthu is really helpful and polite. Although it took a little while, he got it solved by replacing the board.">
+    I found this store from Google search results and tried giving my TV...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 7 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">S</div>
+    <div>
+      <h3>Sanjay AV</h3>
+      <span class="date">4 months ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Mr. Muthu from GV Electronics is highly professional and addressed..."
+     data-full="Mr. Muthu from the GV Electronics is highly professional and able to address the issue of my Samsung soundbar auto restart issue within a day. With 3 months service warranty, I feel the money I paid is a good value for money.">
+    Mr. Muthu from GV Electronics is highly professional and addressed...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 8 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">M</div>
+    <div>
+      <h3>Magesh Muniratthinam</h3>
+      <span class="date">5 months ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Mr. Muthu Kumar is on time and very punctual in keeping his commitment..."
+     data-full="Mr. Muthu Kumar is on time and very punctual in keeping his commitment. Highly qualified technician who diagnoses faults by seeing the TV condition at the initial stage itself. Very polite and respectful person. I recommend him confidently.">
+    Mr. Muthu Kumar is on time and very punctual in keeping his commitment...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 9 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">R</div>
+    <div>
+      <h3>Ram Moorthy</h3>
+      <span class="date">5 months ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Excellent service provider. I took his service for my 55 inch TV..."
+     data-full="Excellent service provider. I took his service for my 55 inch TV and he replaced the screen and subsequently changed the board as well. Completely satisfied with his service and at an affordable cost. Most recommended.">
+    Excellent service provider. I took his service for my 55 inch TV...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 10 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">L</div>
+    <div>
+      <h3>Lionel Lucas</h3>
+      <span class="date">5 months ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="I recently got my Samsung 43-inch TV repaired at GV Electronics..."
+     data-full="I recently got my Samsung 43-inch TV repaired at GV Electronics, and I must say I’m extremely satisfied with their service. They are very genuine, professional, and reliable. From the time of diagnosis to repair, everything was handled smoothly and transparently. They clearly explained the issue, provided a fair quote, and fixed the TV in a timely manner. What impressed me the most was their honesty and dedication to quality service. It’s hard to find such trustworthy technicians these days. I highly recommend GV Electronics to anyone looking for dependable electronics repair!">
+    I recently got my Samsung 43-inch TV repaired at GV Electronics...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 11 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">S</div>
+    <div>
+      <h3>Sridhar N</h3>
+      <span class="date">10 months ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Best LED TV service centre. Quick and excellent service..."
+     data-full="Best LED TV service centre. Quick and excellent service. My Sony 43 inch smart TV display was not working. I visited the Sony service centre but my TV problem was not resolved and the service cost was very high. GV Electronics offered the best price with quick response and perfect work. I’m really happy. Thanks to GV Electronics.">
+    Best LED TV service centre. Quick and excellent service...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 12 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">L</div>
+    <div>
+      <h3>Lucas GNC</h3>
+      <span class="date">2 months ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Very good doorstep service. Within 5 hours service done..."
+     data-full="Very good doorstep service. Within 5 hours service was done at a reasonable price with 1 year warranty. Thank you GV Electronics.">
+    Very good doorstep service. Within 5 hours service done...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 13 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">J</div>
+    <div>
+      <h3>Jeya Raj</h3>
+      <span class="date">2 months ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Good service, very knowledgeable about the product..."
+     data-full="Good service, very knowledgeable about the product, and the price quoted is reasonable compared to other sources.">
+    Good service, very knowledgeable about the product...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 14 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">M</div>
+    <div>
+      <h3>Mohammed Shahinsha</h3>
+      <span class="date">3 years ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Expert in Sony Blu-ray systems. Genuine and perfect technician..."
+     data-full="Expert in Sony Blu-ray systems. Genuine and perfect technician. Recently I gave my Sony Blu-ray player for service due to a sound issue, and he fixed it at a reasonable charge within just two days. Even the Sony service centre refused to repair it, saying it was an old version and would cost around 5k. He repaired it for only 2.5k.">
+    Expert in Sony Blu-ray systems. Genuine and perfect technician...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 15 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">A</div>
+    <div>
+      <h3>Alagarsamy T</h3>
+      <span class="date">9 months ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Thank you for the excellent service provided in repairing my LG Sound Bar..."
+     data-full="Thank you for the excellent service provided in repairing my LG Sound Bar system. I truly appreciate your prompt identification and resolution of the issue. Your doorstep service and the thorough on-site inspection were highly commendable. The professionalism and efficiency displayed throughout the process made a great impression. Keep up the great work!">
+    Thank you for the excellent service provided in repairing my LG Sound Bar...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 16 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">S</div>
+    <div>
+      <h3>Saravanan E</h3>
+      <span class="date">5 months ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="GV Electronics has proven to be a trusted service provider..."
+     data-full="GV Electronics has proven to be a trusted service provider. I'm extremely satisfied with their service—the TV was repaired flawlessly.">
+    GV Electronics has proven to be a trusted service provider...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+<!-- CARD 17 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">D</div>
+    <div>
+      <h3>Dhanus Kodi</h3>
+      <span class="date">3 months ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Prices are competitive with regular discounts and offers..."
+     data-full="Prices are competitive with regular discounts and offers. The staff is knowledgeable and helpful, assisting customers in finding the right product. High-quality products from reputable brands.">
+    Prices are competitive with regular discounts and offers...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 18 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">M</div>
+    <div>
+      <h3>Muthu Kumar</h3>
+      <span class="date">10 months ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Excellent service. Affordable and prompt delivery..."
+     data-full="Excellent service. Affordable and prompt delivery. Clear explanation of the cause of damage. Excellent work by Mr. Muthukumar.">
+    Excellent service. Affordable and prompt delivery...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 19 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">J</div>
+    <div>
+      <h3>Jeggannathan Guna</h3>
+      <span class="date">10 months ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="My MI sound bar was not working. I tried other places..."
+     data-full="My MI sound bar was not working. I have tried other places, but GV Electronics is the best place to fix your TV or sound system. Thanks brother 👍🏽 Keep up the good work.">
+    My MI sound bar was not working. I tried other places...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 20 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">V</div>
+    <div>
+      <h3>Vignesh K</h3>
+      <span class="date">10 months ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Yesterday I gave my Sony TV (2015 model) due to a backlight issue..."
+     data-full="Yesterday I gave my Sony TV (2015 model) due to a backlight issue. Today morning my issue was resolved and it is working fine. They also provided a 6 months warranty. I suggest this centre for genuine and budget-friendly electronics service. Thanks to the concerned person. In the future also, I will come to this centre only.">
+    Yesterday I gave my Sony TV (2015 model) due to a backlight issue...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 21 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">G</div>
+    <div>
+      <h3>Govind Raj</h3>
+      <span class="date">1 year ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="I had a backlight issue with my 32-inch LED TV..."
+     data-full="I had a backlight issue with my 32-inch LED TV. They gave an immediate response over the phone and solved it within 2 days with good support and a friendly manner. Thank you Anand. Best wishes.">
+    I had a backlight issue with my 32-inch LED TV...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 22 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">R</div>
+    <div>
+      <h3>Raviprasad VP</h3>
+      <span class="date">1 year ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="From the moment I contacted them, the customer service was outstanding..."
+     data-full="From the moment I contacted them, the customer service was outstanding. The way they handled the work was complete professionalism. I highly recommend them for anyone needing TV service. Their professionalism, expertise, and commitment to customer satisfaction truly set them apart. I will definitely be using their services again in the future and referring them to family and friends.">
+    From the moment I contacted them, the customer service was outstanding...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 23 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">D</div>
+    <div>
+      <h3>Dev Kanchen</h3>
+      <span class="date">1 year ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Excellent. Extremely knowledgeable. I’ve sought his advice and services..."
+     data-full="Excellent. Extremely knowledgeable. I’ve sought his advice and services on multiple TV models through the years. Always sensible and precise ❤️">
+    Excellent. Extremely knowledgeable. I’ve sought his advice and services...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 24 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">T</div>
+    <div>
+      <h3>Thangaraj Vagulabaranam</h3>
+      <span class="date">2 years ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="As soon as the complaint was registered, we received a call..."
+     data-full="As soon as the complaint was registered, we received a call from the concerned person. He came to our place, quickly assessed the problem, and informed us of the likely cost. The TV was repaired and installed on the second day as committed. We are very happy with the excellent service and the person’s professional approach. Keep it up.">
+    As soon as the complaint was registered, we received a call...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+
+<!-- CARD 25 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">H</div>
+    <div>
+      <h3>Hemalatha Johnson</h3>
+      <span class="date">1 year ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Prompt and excellent TV service by Muthukumar..."
+     data-full="Prompt and excellent TV service by Muthukumar. Fully satisfied and happy.">
+    Prompt and excellent TV service by Muthukumar...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 26 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">S</div>
+    <div>
+      <h3>Sridhar R</h3>
+      <span class="date">5 months ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Good technician with strong knowledge who identified the issue quickly..."
+     data-full="Good technician having strong knowledge. He identified the issue and repaired it properly with impressive quick delivery.">
+    Good technician with strong knowledge who identified the issue quickly...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 27 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">L</div>
+    <div>
+      <h3>Lithhran Raghuraman</h3>
+      <span class="date">1 year ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="One of the best service centres. My Sony TV 42-inch had a display problem..."
+     data-full="One of the best service centres. My Sony TV 42-inch had a display problem. A Sony service technician said the display had to be changed, but the model display was not available. GV Electronics repaired it without changing the display, and it has been working perfectly for the last three years without any problem. Thanks for the wonderful work.">
+    One of the best service centres. My Sony TV 42-inch had a display problem...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 28 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">A</div>
+    <div>
+      <h3>Aravind B</h3>
+      <span class="date">1 year ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="I shared the TV problem through a video and immediately got a call..."
+     data-full="I shared the TV problem through a video and immediately received a call from GV Electronics with multiple options to resolve the issue at different costs based on life and warranty. They even recommended a lower-cost option, showing they are not money-minded. Within an hour, they reached my home and solved the problem patiently. Now there are no lines on the TV display and it is working well. Even after service, they asked me to call anytime if there are issues. They are truly customer-centric. I strongly recommend them to friends and relatives for Smart LED TV problems.">
+    I shared the TV problem through a video and immediately got a call...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 29 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">D</div>
+    <div>
+      <h3>Dhilip Kumar</h3>
+      <span class="date">1 year ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="I recently had an issue with my Sony TV that stopped working unexpectedly..."
+     data-full="I recently had an issue with my Sony TV, which stopped working unexpectedly. After searching for repair services on Google, I came across GV Electronics. I was impressed with their prompt response and same-day doorstep service. The technician arrived on time and was professional, knowledgeable, and efficient in diagnosing and fixing the issue. Thanks to GV Electronics, my TV was up and running again by the end of the day. I highly recommend their quick and reliable service to anyone needing electronic repairs.">
+    I recently had an issue with my Sony TV that stopped working unexpectedly...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 30 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">R</div>
+    <div>
+      <h3>Reena Abdul Razack</h3>
+      <span class="date">1 year ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="I’m really impressed with the service provided by Muthu Kumar..."
+     data-full="I’m really impressed with the service provided by Muthu Kumar. They came promptly, assessed the issue, and took the TV to their place for repair. The problem was rectified within a day, and the TV is now working perfectly. Quick, efficient, and professional service. Highly recommended!">
+    I’m really impressed with the service provided by Muthu Kumar...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 31 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">A</div>
+    <div>
+      <h3>Aswyn Varam</h3>
+      <span class="date">1 year ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="I am new to the area and after BOAT customer service declined..."
+     data-full="I am new to the area and after BOAT customer service declined service for my non-warranty soundbar, I reached GV Electronics and got it repaired within just a day at a reasonable cost. I am very much satisfied with the quality of work and the time taken to fix it. I will definitely recommend them for any electronic repairing.">
+    I am new to the area and after BOAT customer service declined...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 32 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">A</div>
+    <div>
+      <h3>Aruna M</h3>
+      <span class="date">1 year ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="I recently had my TV repaired by GV Electronics..."
+     data-full="I recently had my TV repaired by GV Electronics – Mr. Muthukumar, and I’m highly impressed with their service. They promptly fixed the issue, and my TV is now functioning flawlessly. Their communication throughout the process was clear and reassuring, keeping me informed at every step. The pricing was reasonable for the quality of work provided. Overall, I’m extremely satisfied with their professionalism and efficiency. I would definitely recommend Mr. Muthukumar to anyone in need of TV repair services.">
+    I recently had my TV repaired by GV Electronics...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 33 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle green">A</div>
+    <div>
+      <h3>Acceris Teksol</h3>
+      <span class="date">1 year ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="They visited home the same day I called..."
+     data-full="They visited home the same day I called. They checked my LED TV which was not used for more than 4 years. He said he will try and made it work within 3 days. The service was excellent and the service charges were very affordable. Even after the service was done, he followed up to check whether the TV was working in good condition. Thank you GV Electronics for the excellent service.">
+    They visited home the same day I called...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">B</div>
+    <div>
+      <h3>Balasubramanian Raja</h3>
+      <span class="date">1 year ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="For my LED TV display problem contacted GV Electronics. Excellent service by Mr. Muthukumar..."
+     data-full="For my LED TV display problem contacted GV Electronics. Excellent service by Mr. Muthukumar. Very professional approach. Quick response, identified problem based on WhatsApp details, indicated replacement cost, home visit to verify and took the unit for service and returned in quick time. Thanks to GV and Muthukumar.">
+    For my LED TV display problem contacted GV Electronics. Excellent service by Mr. Muthukumar...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">R</div>
+    <div>
+      <h3>Rajesh Kumar</h3>
+      <span class="date">9 months ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Good behaviour and honest. Timing and service all are satisfied..."
+     data-full="Good behaviour and honest. Timing and service all are satisfied. As a customer, very good electronics service. Well done, keep it up brother 🤗👍">
+    Good behaviour and honest. Timing and service all are satisfied...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">S</div>
+    <div>
+      <h3>Suresh</h3>
+      <span class="date">1 year ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="My Samsung 40” TV had display problem. I contacted GV Electronics and the issue was rectified within a day..."
+     data-full="My Samsung 40” TV had display problem. I contacted GV Electronics and the TV display issue was rectified within a day. Very knowledgeable and responsible work. Really appreciate his way of work.
+
+Two years back, he repaired my 2006 model Philips home theatre and it is working fine till now.
+
+This is the right place to repair. Thank you sir.">
+    My Samsung 40” TV had display problem. I contacted GV Electronics and the issue was rectified within a day...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">S</div>
+    <div>
+      <h3>Senthil Moorthy</h3>
+      <span class="date">1 year ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Very efficient and experienced person. My LG TV was auto functioning and the issue was fixed within 30 minutes..."
+     data-full="Very efficient and experienced person. My LG TV was auto functioning and I thought it would cost above 2000 and take a long time to resolve. But he fixed it in less than 30 minutes, and the service charge was much lower than I expected. I am fully satisfied with your service. Thanks.">
+    Very efficient and experienced person. My LG TV was auto functioning and the issue was fixed within 30 minutes...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">M</div>
+    <div>
+      <h3>Mohan Ram</h3>
+      <span class="date">2 years ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Excellent service by Mr. Muthu. My VU TV suddenly shut down and was not turning on..."
+     data-full="Excellent service by Mr. Muthu. My VU TV suddenly shut down and was not turning on. I gave it here after a lot of hesitation, but he did a very good job and completed the work in just 2 days. The amount he charged was also very less compared to other showrooms. I highly recommend this place for LED TV repair work.">
+    Excellent service by Mr. Muthu. My VU TV suddenly shut down and was not turning on...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">S</div>
+    <div>
+      <h3>Sameo Vijay</h3>
+      <span class="date">2 years ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Excellent service by GV Electronics! Prompt response, right-valued repair cost, and fast LED TV repair within 24 hours..."
+     data-full="Excellent service by GV Electronics! Especially prompt, right-valued repair cost, no hidden charges, 6 months post-service warranty, and fast repair of my LED TV within 24 hours. Appreciate Muthukumar and his team! Keep up your good work. I strongly recommend GV Electronics, one of the best in Chennai.">
+    Excellent service by GV Electronics! Prompt response, right-valued repair cost, and fast LED TV repair within 24 hours...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">K</div>
+    <div>
+      <h3>Kodees Waran</h3>
+      <span class="date">2 years ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="My TV had a display issue. Failure identification and explanation were good, and the service was completed on time..."
+     data-full="My TV had a display issue. Failure identification and explanation were good. Overall service was also good and completed as per the committed time. Failure identification and service were excellent. Best service and trustworthy guys.">
+    My TV had a display issue. Failure identification and explanation were good, and the service was completed on time...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">P</div>
+    <div>
+      <h3>Porselvan Anbu</h3>
+      <span class="date">2 years ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Mr. Muthu visited our place at Kattupakkam and serviced our 39-inch VU TV..."
+     data-full="Mr. Muthu visited our place at Kattupakkam and serviced our 39-inch VU TV. He personally picked up and returned it in the same mint condition. He offered immediate and clear solutions for the TV's problem and charged a nominal amount. Best and timely service.">
+    Mr. Muthu visited our place at Kattupakkam and serviced our 39-inch VU TV...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 35 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">A</div>
+    <div>
+      <h3>Aravind Sai</h3>
+      <span class="date">8 months ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Thanks for your support and help. Good service. My 32-inch Micromax TV is now working well and clear..."
+     data-full="Thanks for your support and help. Good service. My 32-inch Micromax TV is now working well and clear. Keep it up ✨✨. Very good knowledge 👏👏.">
+    Thanks for your support and help. Good service. My 32-inch Micromax TV is now working well and clear...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 36 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">M</div>
+    <div>
+      <h3>Mani Ganesh</h3>
+      <span class="date">3 years ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Amazing service! The technician is knowledgeable and effective in providing solutions..."
+     data-full="Amazing service! The technician is very knowledgeable and effective in providing solutions. His service is affordable and pocket-friendly. The best part, he is very courteous in his approach (less talk, more work). The 'GO TO GUY' for any issues with LCD/LED TVs. Will definitely recommend this person to my friends as well. Positive aspects: Responsiveness, Quality, Professionalism, Value.">
+    Amazing service! The technician is knowledgeable and effective in providing solutions...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+
+<!-- CARD 37 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">M</div>
+    <div>
+      <h3>Muthu Selvi</h3>
+      <span class="date">1 year ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Excellent and prompt service. Mr. Muthu Kumar is experienced and knowledgeable..."
+     data-full="Excellent and prompt service. Mr. Muthu Kumar is an experienced and knowledgeable person. He identifies the exact problem and provides the proper solution and service. We have received service from GV Electronics two times and are very much satisfied. I would like to refer them for Sony television-related services.">
+    Excellent and prompt service. Mr. Muthu Kumar is experienced and knowledgeable...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 38 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">M</div>
+    <div>
+      <h3>Mohan Prabhu</h3>
+      <span class="date">2 years ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Very efficient and experienced technician. If he can rectify, he will do it; otherwise he is honest..."
+     data-full="Very efficient and experienced technician to find problems and resolve them. If he can rectify an issue, he will do it; otherwise, he will honestly say he can't. A nice gentleman to deal with and very polite. Highly recommended for any services related to televisions and other electronic systems. Best service.">
+    Very efficient and experienced technician. If he can rectify, he will do it; otherwise he is honest...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 39 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">K</div>
+    <div>
+      <h3>Karthick C</h3>
+      <span class="date">2 years ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Had issues with Yamaha Home Theatre receiver and got it fixed to my satisfaction..."
+     data-full="Had issues with my Yamaha Home Theatre receiver and got it fixed to my satisfaction here. The technician ensures that not only the reported problem is fixed but also any other issues he could find in the system. Highly recommended.">
+    Had issues with Yamaha Home Theatre receiver and got it fixed to my satisfaction...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 40 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">R</div>
+    <div>
+      <h3>Ramchandran</h3>
+      <span class="date">1 year ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Technician provided insights after seeing the issue via video. Issue rectified with 6 months warranty..."
+     data-full="The technician provided us insights when the issue was shared through video. The issue was rectified and he also provided 6 months of warranty for the same. Good service.">
+    Technician provided insights after seeing the issue via video. Issue rectified with 6 months warranty...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 41 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">V</div>
+    <div>
+      <h3>Vignesh Natarajan</h3>
+      <span class="date">1 year ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Samsung 43\" TV backlight issue was fixed promptly by GV Electronics..."
+     data-full="Issue: Samsung 43\" 2020 model TV had a sudden black screen while sound was coming. GV Electronics' Muthu Kumar came the next day, confirmed it was a backlight issue, and replaced it within 45 minutes at a cost of 4k. Highly recommended for backlight replacement. Samsung Service Engineer quoted 24k for the panel and 8k for the backlight with additional fees, so I chose GV Electronics instead.">
+    Samsung 43" TV backlight issue was fixed promptly by GV Electronics...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 42 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">S</div>
+    <div>
+      <h3>Saravanan Sundaram</h3>
+      <span class="date">4 years ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="My Zebronics speaker had audio issues, but GV Electronics fixed it promptly..."
+     data-full="My Zebronics speaker, bought 4 years ago, had audio issues and I was unable to hear sound. Some people advised going to Ritchie Street, but I chose a local shop. Using Google, I found GV Electronics. They tried to fix the problem and promised delivery by 4 PM but delivered it earlier. Now it works properly. Thank you! Highly recommend.">
+    My Zebronics speaker had audio issues, but GV Electronics fixed it promptly...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 43 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">K</div>
+    <div>
+      <h3>Karthik Raja</h3>
+      <span class="date">2 years ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Very quick response, cheap and clean work. Rectified my LED TV's display issue within a few hours..."
+     data-full="Very quick response, affordable, and very clean work. Rectified my LED TV's display issue within a few hours as promised. I am totally satisfied with the work. 😊 Thanks!">
+    Very quick response, cheap and clean work. Rectified my LED TV's display issue within a few hours...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 44 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">R</div>
+    <div>
+      <h3>Rajesh Kumar</h3>
+      <span class="date">1 year ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Service is very good. My Infinity sound box had an issue turning on, but it was fixed within a day..."
+     data-full="Service is very good. My Infinity sound box had an issue turning on. Within one day, the issue was fixed. Good work @GV Electronics.">
+    Service is very good. My Infinity sound box had an issue turning on, but it was fixed within a day...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 45 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">R</div>
+    <div>
+      <h3>Rashmi Venkateshan</h3>
+      <span class="date">6 months ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Excellent service! The home theatre setup was done perfectly and the team was very professional..."
+     data-full="Excellent service! The home theatre setup was done perfectly and the team was very professional. They explained everything clearly and ensured everything worked flawlessly. Highly recommended @GV Electronics.">
+    Excellent service! The home theatre setup was done perfectly and the team was very professional...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 46 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">A</div>
+    <div>
+      <h3>Ahmadullah Khan E</h3>
+      <span class="date">2 months ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Very much appreciated... after long time I had good innovation customer service and satisfaction..."
+     data-full="Very much appreciated. After a long time, I experienced good innovative customer service and satisfaction. Keep up the good work! Very satisfactory explanation about the problem and solution. When a small issue came, the team came home immediately and solved it. That's why I love ❤️ GV service — great service with guaranteed satisfaction. Keep rocking!">
+    Very much appreciated... after long time I had good innovation customer service and satisfaction...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 47 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">B</div>
+    <div>
+      <h3>Balachandran D</h3>
+      <span class="date">1 year ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Decided to visit the shop based on the Google review and had a good experience..."
+     data-full="Decided to visit the shop based on the Google review and had a good experience. Highly recommended for TV service. My Vu TV had a backlight issue, and the team fixed it in 1 day using good quality spare parts at a reasonable price. Quality is always their first priority.">
+    Decided to visit the shop based on the Google review and had a good experience...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 48 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">S</div>
+    <div>
+      <h3>Senthilkumar K</h3>
+      <span class="date">1 year ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Good service, called them booked service, within same day service done..."
+     data-full="Good service. I called them and booked a service, and it was completed on the same day. The team is responsible and trustworthy. We can rely on them for any service. Highly recommended.">
+    Good service, called them booked service, within same day service done...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 49 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">S</div>
+    <div>
+      <h3>Santhananm Ramasamy</h3>
+      <span class="date">1 year ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="The person came and inspected my Samsung LED smart TV and found Mother Board was defective..."
+     data-full="The technician came and inspected my Samsung LED Smart TV and found that the motherboard was defective. They replaced it and made the TV functional within a day. Dependable and straightforward service. Maintains punctuality and professionalism. Highly recommended.">
+    The person came and inspected my Samsung LED smart TV and found Mother Board was defective...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 50 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">R</div>
+    <div>
+      <h3>Raj Mohsn</h3>
+      <span class="date">1 year ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Very quick response. They checked my Thomson TV and found out the exact issue in minutes..."
+     data-full="Very quick response. The team checked my Thomson TV and identified the exact issue within minutes. They fixed it on the same day. Money well spent and highly recommended for reliable service.">
+    Very quick response. They checked my Thomson TV and found out the exact issue in minutes...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 51 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">S</div>
+    <div>
+      <h3>Santhosh D</h3>
+      <span class="date">1 year ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="GV Electronics Muthu was very prompt in accessing the issue, fixing it on time..."
+     data-full="GV Electronics Muthu was very prompt in assessing the issue and fixing it on time. I would strongly recommend Muthu for any TV repairs. Excellent service and professional approach.">
+    GV Electronics Muthu was very prompt in accessing the issue, fixing it on time...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+
+<!-- CARD 52 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">N</div>
+    <div>
+      <h3>Nivedaha R</h3>
+      <span class="date">1 year ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="GV Electronics is a reliable place for TV repairs and services..."
+     data-full="GV Electronics is a reliable place for TV repairs and services. Muthukumar provides excellent service and ensures that all repairs are completed on time. Highly recommended for professional and timely service.">
+    GV Electronics is a reliable place for TV repairs and services...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 53 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">A</div>
+    <div>
+      <h3>Arunkumar Sekhar</h3>
+      <span class="date">1 year ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Video of LG TV bought in 2015 went off. They came, gave a professional job receipt before work..."
+     data-full="The video of my LG TV bought in 2015 went off. The team came, provided a professional job receipt before starting, and within 24 hours, finished the repair excellently. Clean, on-point service with zero hassles, topped by a one-year warranty. Highly recommended for anyone. Hopefully, one year later, I can update this from a long-term review perspective.">
+    Video of LG TV bought in 2015 went off. They came, gave a professional job receipt before work...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 54 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">V</div>
+    <div>
+      <h3>Vignesh Venugopal</h3>
+      <span class="date">1 year ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="I faced some issues with my 10-years-old Sony LED TV, I have gone through GV Electronics' earlier reviews..."
+     data-full="I faced some issues with my 10-years-old Sony LED TV. Based on earlier reviews, I felt GV Electronics was the correct place to service my TV. They rectified the issue in a short time, around 6 hours, and delivered the product promptly. Kudos to the team for excellent service!">
+    I faced some issues with my 10-years-old Sony LED TV, I have gone through GV Electronics' earlier reviews...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 55 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">S</div>
+    <div>
+      <h3>Saravana Prakash</h3>
+      <span class="date">3 years ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Had a problem with speaker bar and came here based on Google review..."
+     data-full="Had a problem with my speaker bar and came here based on Google reviews. The issue was immediately identified in front of me and clearly explained along with the charges. The turnaround was fast, and it was delivered in 1 day. Very happy with the service.">
+    Had a problem with speaker bar and came here based on Google review...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 56 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">R</div>
+    <div>
+      <h3>Rakesh Nair</h3>
+      <span class="date">3 years ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="I found this shop via Google and visited them today to get my Creative Speaker repaired..."
+     data-full="I found this shop via Google and visited them today to get my Creative Speaker repaired. Muthu Kumar identified the issue in less than 5 minutes and resolved it quickly, showing his expertise and knowledge. Good response, polite treatment, and reasonable pricing. Very satisfied with his service and professionalism. I would definitely recommend him to my friends for any LED/LCD TV or audio system repairs near Valasaravakkam/Porur.">
+    I found this shop via Google and visited them today to get my Creative Speaker repaired...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 57 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">A</div>
+    <div>
+      <h3>Anandh Dharan</h3>
+      <span class="date">2 years ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="I faced backlight and switch on issue in my LG 55 inch TV which is 10 years old..."
+     data-full="I faced backlight and switch-on issues in my 10-year-old LG 55-inch TV. I received a quick and immediate solution from GV Electronics. The technician has excellent knowledge and provided a very good response. Thank you for the prompt and professional service.">
+    I faced backlight and switch on issue in my LG 55 inch TV which is 10 years old...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 58 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">S</div>
+    <div>
+      <h3>Sathish Kumar MS</h3>
+      <span class="date">1 year ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Serviced Mi 55in TV here to fix a backlight issue..."
+     data-full="Serviced my Mi 55-inch TV here to fix a backlight issue. Proprietor Muthu Kumar visited home (near Porur) for diagnosis, picked up the TV for service, fixed it, and delivered it the same day. Courteous, professional, and reasonably priced. Highly recommended.">
+    Serviced Mi 55in TV here to fix a backlight issue...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 59 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">S</div>
+    <div>
+      <h3>Sureshkumar</h3>
+      <span class="date">1 year ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Called for TV not powering on. He came, checked adaptor, and gave a temporary solution..."
+     data-full="Called for my TV not powering on. He came, checked the adaptor, and identified it as the issue. Provided a temporary adaptor until the next day when it was replaced with a new one. Most importantly, my Yamaha amplifier, which had not worked for the last year, started working. Very satisfied with the service.">
+    Called for TV not powering on. He came, checked adaptor, and gave a temporary solution...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 60 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">B</div>
+    <div>
+      <h3>Baskar S</h3>
+      <span class="date">1 year ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Today I went to the shop with LG TV flickering & fog issue, they identified the issue quickly..."
+     data-full="Today I went to the shop with my LG TV having flickering and fog issues. They identified the problem quickly and resolved it immediately without unnecessarily changing the display. Skilled professionals. It’s worth visiting the shop. Very happy with the work.">
+    Today I went to the shop with LG TV flickering & fog issue, they identified the issue quickly...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 61 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">S</div>
+    <div>
+      <h3>Shiyam Sundar</h3>
+      <span class="date">1 year ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Excellent service at minimal cost. Best place to repair your TVs..."
+     data-full="Excellent service at minimal cost. Best place to repair your TVs. My Realme 43-inch Android TV had a backlight issue, so I visited GV Electronics yesterday. As promised, I received my TV the next day, and it is working perfectly like new. Thanks to GV Electronics. I will recommend them to my friends whenever needed.">
+    Excellent service at minimal cost. Best place to repair your TVs...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 62 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">V</div>
+    <div>
+      <h3>Vedavyas Vemuri</h3>
+      <span class="date">2 years ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Muthukumar from GV Electronics is knowledgeable on the audio systems..."
+     data-full="Muthukumar from GV Electronics is very knowledgeable about audio systems. He stays up to date with technologies and did an excellent job on our Sony Home Theatre system. I would highly recommend him for similar jobs. He is humble and honest about his work, which clearly reflects his passion.">
+    Muthukumar from GV Electronics is knowledgeable on the audio systems...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 63 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">S</div>
+    <div>
+      <h3>Subramanian T</h3>
+      <span class="date">2 years ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="My Samsung TV had a backlight problem and I reached out to GV Electronics..."
+     data-full="My Samsung TV had a backlight problem, and I reached out to GV Electronics after checking their Google reviews. They are very professional. They came home, collected the TV, provided an acknowledgement receipt, explained the problem clearly, and delivered the TV in a day. Highly recommended for responsiveness, quality, professionalism, and value. Thanks for your excellent service.">
+    My Samsung TV had a backlight problem and I reached out to GV Electronics...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 64 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">G</div>
+    <div>
+      <h3>Girish Kumar V</h3>
+      <span class="date">2 years ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Excellent service. Thanks a lot for your timely support and providing solution..."
+     data-full="Excellent service. Thanks a lot for your timely support and providing a solution. Very satisfied with the service. I would definitely refer GV Electronics to my friends. Wishing the team all the best.">
+    Excellent service. 👍 Thanks a lot for your timely support and providing solution...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 65 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">M</div>
+    <div>
+      <h3>Mani Kandan</h3>
+      <span class="date">2 years ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="My Vu TV was not working and booked service. Attended promptly on time and identified the problem quickly..."
+     data-full="My Vu TV was not working, so I booked a service. The technician attended promptly on time, identified the problem quickly, and explained everything to me. Suggested replacing the motherboard and completed the repair very quickly. He also showed me the old motherboard and its condition, which most service centers do not do. Very satisfied with the service. Services include 3D TVs, general repairs, and in-home repairs.">
+    My Vu TV was not working and booked service. Attended promptly on time and identified the problem quickly...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 66 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">L</div>
+    <div>
+      <h3>Lavanya Damodar</h3>
+      <span class="date">2 years ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="I was so happy to get my TV repaired properly and on time with minimal charges..."
+     data-full="I was very happy to get my TV repaired properly and on time with minimal charges. Proper advice was given by Mr. Anand, and we had good backup support too. Thank you Anand sir. It is rare to see such professionally ethical people. Highly satisfied with the service.">
+    I was so happy to get my TV repaired properly and on time with minimal charges...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 67 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">V</div>
+    <div>
+      <h3>Vasudevan D</h3>
+      <span class="date">2 years ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Nice service, delivered within a day. Also they have taken care of pickup and delivery..."
+     data-full="Nice service, delivered within a day. They also took care of pickup and delivery. The issue was clearly explained, and the approach to solving it was very good. Service cost is very reasonable, and the work was excellent. Highly satisfied with the quality and value.">
+    Nice service, delivered within a day. Also they have taken care of pickup and delivery...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 68 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">M</div>
+    <div>
+      <h3>Manikandaan Travi</h3>
+      <span class="date">3 years ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Impressed on your work bro, I took my Benq monitor with restart issue..."
+     data-full="Impressed with your work! I brought my Benq monitor which had a restart issue and sometimes went dead. He serviced the LED monitor very well and charged a reasonable amount. 5 stars for his responsiveness, quality, and professionalism. Highly recommended.">
+    Impressed on your work bro, I took my Benq monitor with restart issue...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 69 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">B</div>
+    <div>
+      <h3>Balaji Krish</h3>
+      <span class="date">3 years ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Recently done a service for my Panasonic 43 inch TV (issue: no picture but audio working fine)..."
+     data-full="Recently, I had a service done for my Panasonic 43-inch TV (issue: no picture but audio was working fine). After the service with GV Electronics, it is now working perfectly. The service was completed in 2 days. Very trustworthy and professional person. Highly satisfied!">
+    Recently done a service for my Panasonic 43 inch TV (issue: no picture but audio working fine)...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 71 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">A</div>
+    <div>
+      <h3>Alim Ahmed S</h3>
+      <span class="date">3 years ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="I have a problem in my Samsung 32&quot; LED TV. I went to GV Electronics near my place..."
+     data-full="I had a problem with my Samsung 32-inch LED TV. I went to GV Electronics near my place in Porur. The technician identified and resolved the TV issue within 15 minutes at an affordable price. Now my TV is working perfectly. The work ethics are enthusiastic and professional. I highly recommend visiting this shop for any electronics issues.">
+    I have a problem in my Samsung 32" LED TV. I went to GV Electronics near my place...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 72 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">S</div>
+    <div>
+      <h3>Saravanan T</h3>
+      <span class="date">2 years ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Very good service and they explain more about do’s and don’ts of electronics..."
+     data-full="Very good service. The team explains in detail about the do’s and don’ts of electronics. They provide excellent offline support. I had a very good experience with GV Electronics. Highly recommended for TV repairs and general electronics service. Thank you, team!">
+    Very good service and they explain more about do’s and don’ts of electronics...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 73 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">S</div>
+    <div>
+      <h3>Subu Sridhar</h3>
+      <span class="date">1 year ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="I gave my Altec Lansing 2.1 speaker audio system which had fluctuating volume..."
+     data-full="I gave my Altec Lansing 2.1 speaker audio system, which had a fluctuating volume, to GV Electronics. Mr. Muthukumar attended to the fault and rectified it at a very minimal cost. He is extremely professional and soft-spoken. Today, my music system works perfectly without any issues. Highly satisfied with the service.">
+    I gave my Altec Lansing 2.1 speaker audio system which had fluctuating volume...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 74 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">S</div>
+    <div>
+      <h3>Sathish</h3>
+      <span class="date">3 years ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Problem: No picture but sound ok. LED backlights replaced..."
+     data-full="Problem: No picture but sound was okay. The LED backlights were replaced. The service was done with a clear diagnosis of the problem without exaggerating the future life of the TV after repair. The TV is working well now. Thank you, Mr. Muthukumar. Highly satisfied with the professionalism.">
+    Problem: No picture but sound ok. LED backlights replaced...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 75 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">P</div>
+    <div>
+      <h3>Pandiyan Ravi</h3>
+      <span class="date">3 years ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="LG TV super good service. Quick, fast, very best service..."
+     data-full="LG TV super good service! Quick, fast, and very professional. All types of TVs serviced are handled expertly. Very happy with the service provided. Thank you for the excellent TV service, specialists at GV Electronics.">
+    LG TV super good service. Quick, fast, very best service...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+<!-- CARD 76 -->
+<div class="review-card">
+  <div class="review-head">
+    <div class="profile-circle orange">A</div>
+    <div>
+      <h3>Anand N</h3>
+      <span class="date">2 years ago</span>
+    </div>
+    <img class="g-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png">
+  </div>
+
+  <div class="stars">★★★★★</div>
+
+  <p class="review-text"
+     data-short="Very professional service. Took time to identify the issue and also provided inputs..."
+     data-full="Very professional service. The technician took time to carefully identify the issue and also provided useful inputs on how to avoid such problems in the future. The follow-up call made the experience all the more worthwhile. Highly satisfied with the responsiveness and professionalism.">
+    Very professional service. Took time to identify the issue and also provided inputs...
+  </p>
+
+  <span class="read-more" onclick="toggleReadMore(this)">Read more</span>
+</div>
+
+
+
+
+
+</div>
+
+    <button class="nav-btn right" onclick="moveSlide(1)">❯</button>
+
+  </div>
+</section>
+
+<!-- DISCLAIMER -->
+<!-- <section class="disclaimer-section">
+  <p class="disclaimer-title">Disclaimer:</p>
+
+  <p>
+    GV Electronics Repair & Services is an independent third-party service provider
+    offering repair and maintenance services for home appliances and electronic devices.
+    We are not authorized by or affiliated with any brand, manufacturer, or company.
+  </p>
+
+  <p>
+    We provide repair and servicing for multi-brand products strictly after the
+    completion of the official one-year manufacturer warranty.
+    All logos, brand names, and trademarks used on this website are the property
+    of their respective owners and are used for identification purposes only.
+  </p>
+</section> -->
+
+<!-- FOOTER INFO -->
+<footer class="footer-info">
+  <div class="footer-container">
+
+    <!-- LEFT -->
+    <div class="footer-box">
+      <!-- <img src="images/gv-logo.png" alt="GV Electronics Logo" class="footer-logo"> -->
+
+      <h4>Registered Name:</h4>
+      <p>GV Electronics Repair & Services</p>
+
+      <p class="bold">SERVICE PROVIDER TYPE:</p>
+      <p>Independent Third-Party Repair Service</p>
+    </div>
+
+    <!-- MIDDLE -->
+    <div class="footer-box">
+      <h4>Address</h4>
+
+      <p>
+        📍 12A, Andal Nagar Main Road,<br>
+        Alapakkam, Porur,<br>
+        Chennai – 600116, Tamil Nadu
+      </p>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="footer-box">
+      <section id="contact" class="contact-section"></section>
+      <h4>Contact Us</h4>
+
+      <p>📞 Phone No.: +91 75501 90085</p>
+      <p>📞 Phone No.: +91 96000 05384</p>
+      <p>✉️ Email: gvelectronicsservice@gmail.com</p>
+      <p>🕘 Working Timings : 9:00 AM – 9:00 PM</p>
+    </div>
+
+  </div>
+
+  <p class="footer-note">
+    GV Electronics Repair & Services is an independent repair service provider
+    not affiliated with any brand manufacturers. All brand names are used for
+    identification purposes only.
+  </p>
+</footer>
+
+<section class="map">
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d124378.9666937696!2d80.00860549726565!3d13.0456821!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5261171627c393%3A0x98af00591ee381ee!2sGV%20Electronics%20-%20LG%20Samsung%20Vu%20Sony%20Smart%20LED%20TV%20Service%20Centre!5e0!3m2!1sen!2sin!4v1770149537492!5m2!1sen!2sin"
+    loading="lazy">
+  </iframe>
+</section>
+<!-- FOOTER BOTTOM BAR -->
+<div class="footer-bottom">
+
+  <div class="footer-bottom-container">
+
+    <!-- LEFT -->
+    <div class="footer-left">
+      © GV ELECTRONICS
+    </div>
+
+    <!-- CENTER -->
+    <div class="footer-social">
+  <a href="https://www.facebook.com/people/Muthu-Kumar/pfbid0o3F8bQsEgWjYSagoeBq4wQCGqCmcqiDMn1EPGho2x1j2zZEvmM3sAMejyS5FPT8Pl/?rdid=BByNijocvZOgSpmt&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1HjVEPUtbA%2F" 
+     target="_blank" rel="noopener">
+    <i class="fab fa-facebook-f"></i>
+  </a>
+
+  <a href="https://www.instagram.com/muthukumar17051988?igsh=d204ODd5MjJrcngz" 
+     target="_blank" rel="noopener">
+    <i class="fab fa-instagram"></i>
+  </a>
+
+  <a href="https://www.youtube.com/@muthukumar-zv6ff" 
+     target="_blank" rel="noopener">
+    <i class="fab fa-youtube"></i>
+  </a>
+</div>
+
+
+    <!-- RIGHT -->
+    <div class="footer-right">
+      Developed by: <span>HR WEB SOLUTIONS</span>
+    </div>
+
+  </div>
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>
